@@ -16,7 +16,7 @@ body{
    padding-top: 20px;
    padding-bottom: 0px;  
    position:absolute;
-   top: 25px;
+  top: 110px;
    right: 25%;
    border: 5px solid rgb(250, 210, 219);
 }
@@ -25,11 +25,75 @@ body{
   color: rgb(240, 154, 164);
 } 
 .nav{
+  display: flex;
+  justify-content: right;
+  gap: 250px;
+  text-align: right;
   position: absolute;
-  top: 150px;
-  padding: 10px;
+  top: 0px;
+  padding: 20px;
   background-color: rgb(253, 250, 250);
-  border: 5px solid #f3e1e1;
+  border: 5px solid #ffe0f6;
   border-radius: 5px;
-  width:98%;
+  width: 99%
+}
+.box{
+    padding : 0px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    border-radius: 270px;
+    color: rgb(249, 168, 211);
+    width: 250px;
+    margin-top: -100px;
+    border: 5px solid rgb(253, 206, 233);
+    position:absolute;
+    top: 43%;
+    left: 20%;
+}
+.box1{
+    padding : 0px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    border-radius: 270px;
+    color: rgb(249, 168, 211);
+    width: 250px;
+    margin-top: -100px;
+    border: 5px solid rgb(253, 206, 233);
+    position:absolute;
+    top: 43%;
+    left: 60%;
+}
+.p{
+  color: rgb(242, 129, 189);
+  padding: 60px;
+   text-align: center;
+   background-color: rgb(253, 250, 250);
+   border-radius: 10px;
+   width: 50%;
+   padding-top: 20px;
+   padding-bottom: 300px;  
+   position:absolute;
+   bottom: 135px;
+   left: 50px;
+   border: 5px solid rgb(250, 210, 219);
+}
+.p1{
+    color: rgb(242, 129, 189);
+  padding: 60px;
+   text-align: center;
+   background-color: rgb(253, 250, 250);
+   border-radius: 10px;
+   width: 50%;
+   padding-top: 20px;
+   padding-bottom: 300px;  
+   position:absolute;
+   bottom: 135px;
+   left: 50px;
+   border: 5px solid rgb(250, 210, 219);
+}
+
+.bimg{
+  position: absolute;
+  top: 0px;
+  left: 885px;
 }
