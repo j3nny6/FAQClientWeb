@@ -1,99 +1,112 @@
-* {
+ * {
   box-sizing: border-box;
 }
 main {
   text-align: center;
+ 
 }
 body{
-   background-color: hsl(53, 60%, 92%);
+   background-color: rgb(255, 229, 227);
 }
-.header {
-   padding: 60px;
-   text-align: center;
-   background-color: rgb(253, 250, 250);
-   border-radius: 10px;
-   width: 50%;
-   padding-top: 20px;
-   padding-bottom: 0px;  
-   position:absolute;
-  top: 110px;
-   right: 25%;
-   border: 5px solid rgb(250, 210, 219);
-}
-.h1 {
-  font-family: 'Trirong', serif;
-  color: rgb(240, 154, 164);
-} 
-.nav{
-  display: flex;
-  justify-content: right;
-  gap: 250px;
-  text-align: right;
-  position: absolute;
-  top: 0px;
-  padding: 20px;
-  background-color: rgb(253, 250, 250);
-  border: 5px solid #ffe0f6;
-  border-radius: 5px;
-  width: 99%
-}
-.box{
-    padding : 0px;
+.info {
+    padding: 25px;
     background-color: rgb(255, 255, 255);
-    text-align: center;
-    border-radius: 270px;
-    color: rgb(249, 168, 211);
-    width: 250px;
-    margin-top: -100px;
-    border: 5px solid rgb(253, 206, 233);
-    position:absolute;
-    top: 43%;
-    left: 20%;
-}
-.box1{
-    padding : 0px;
-    background-color: rgb(255, 255, 255);
-    text-align: center;
-    border-radius: 270px;
-    color: rgb(249, 168, 211);
-    width: 250px;
-    margin-top: -100px;
-    border: 5px solid rgb(253, 206, 233);
-    position:absolute;
-    top: 43%;
-    left: 60%;
-}
-.p{
-  color: rgb(242, 129, 189);
-  padding: 60px;
-   text-align: center;
-   background-color: rgb(253, 250, 250);
-   border-radius: 10px;
-   width: 50%;
-   padding-top: 20px;
-   padding-bottom: 300px;  
+    border-radius: 20px;
+    border: 5px solid rgb(246, 189, 211);
+   display: inline-block;
+   vertical-align: top;
+   width: 1808px;
+   height: 1000px;
+   text-align: left;
+   margin-top: 70px;
    position:absolute;
-   bottom: 135px;
-   left: 50px;
-   border: 5px solid rgb(250, 210, 219);
-}
-.p1{
-    color: rgb(242, 129, 189);
-  padding: 60px;
-   text-align: center;
-   background-color: rgb(253, 250, 250);
-   border-radius: 10px;
-   width: 50%;
-   padding-top: 20px;
-   padding-bottom: 300px;  
-   position:absolute;
-   bottom: 135px;
-   left: 50px;
-   border: 5px solid rgb(250, 210, 219);
+   top: 29%;
+   left: 1%;
+
 }
 
-.bimg{
-  position: absolute;
-  top: 0px;
-  left: 885px;
+.cardt {
+    padding : 0px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    border-radius: 270px;
+    color: rgb(249, 167, 179);
+    width: 250px;
+    margin-top: -100px;
+    border: 5px solid rgb(255, 199, 208);
+    position:absolute;
+    top: 27%;
+    left: 43%;
+    
+}
+.header {
+   color: rgb(250, 171, 171);
+   padding: 50px;
+   text-align: center;
+   background-color: rgb(255, 249, 223);
+   border-radius: 20px;
+   width: 50%;
+   padding-top: 20px;
+   padding-bottom: 100px;  
+   position:absolute;
+   top: 20px;
+   right: 25%;
+   border: 5px solid rgb(255, 255, 252);
+}
+.tag{
+    display: inline-block;
+    padding : 15px;
+    background-color: rgb(255, 250, 190);
+    border-radius: 10px;
+    margin: 70px;
+    position:relative;
+    top: 50px;
+}
+
+.tag2{
+    display: inline-block;
+    padding : 15px;
+    background-color: rgb(255, 250, 190);
+    border-radius: 10px;
+    margin: 70px;
+    position:relative;
+    top: 50px;
+}
+.image1 {
+    display: inline-block;
+    border-radius: 10%;
+    width:210px;
+    height:270px;
+    margin:80px;
+    top:75px;
+    position:relative;
+}
+
+.image2 {
+    display: inline-block;
+    border-radius: 10%;
+    width:210px;
+    height:270px;
+    margin:80px;
+    bottom:90px;
+    position:relative;
+}
+.footer-content {
+    padding: 15px;
+    background-color: rgb(255, 252, 228);
+    border-radius: 40px;
+    border: 3px solid rgb(255, 255, 255);
+    width: 30%;
+   text-align: center;
+   margin-left: 35%;
+   bottom:-700px;
+   position:absolute;
+}
+.desc {
+    padding : 15px;
+    border-radius: 10px;
+    margin: 15px;
+    position:relative;
+    left: 1px;
+    bottom: 350px;
 }
